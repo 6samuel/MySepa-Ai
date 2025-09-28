@@ -1,0 +1,30 @@
+{
+  "name": "servicehub-order-service",
+  "version": "1.0.0",
+  "description": "Order management and routing service for ServiceHub platform",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express-validator": "^7.0.1",
+    "socket.io": "^4.7.2",
+    "socket.io-client": "^4.7.2",
+    "redis": "^4.6.7",
+    "geolib": "^3.3.4",
+    "axios": "^1.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.6.2"
+  },
+  "keywords": ["servicehub", "orders", "routing", "microservice"],
+  "author": "ServiceHub Team",
+  "license": "ISC"
+}
